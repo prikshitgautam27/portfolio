@@ -28,45 +28,43 @@ PERSONAL:
 - Full name: Prikshit Gautam
 - Location: Patiala, Punjab, India
 - Email: pgautamlinkedin@gmail.com
-- LinkedIn: linkedin.com/in/prikshit-gautam
+- LinkedIn: linkedin.com/in/prikshitgautam0055
 - GitHub: github.com/prikshitgautam27
 
 EDUCATION:
-- B.E. in Electronics and Computer Engineering
-- Thapar Institute of Engineering & Technology (TIET), Patiala
-- Duration: 2023 - 2027 (currently in 2nd year)
+- B.E. in Electronics and Computer Engineering, Thapar Institute of Engineering and Technology, Patiala
+- August 2023 to May 2027 (final year), CGPA 8.56
 
 SKILLS:
-- Languages: Python, C++, MATLAB, SQL
-- ML/AI: PyTorch, TensorFlow, scikit-learn, YOLOv8, LangChain, Hugging Face, FAISS, OpenCV, LSTM/RNN, NLP, RAG, Computer Vision
-- Full Stack: React, Node.js, Express, MongoDB, MySQL, Tailwind CSS
-- Cloud/Tools: AWS Lambda, AWS S3, AWS EC2, Flask, Streamlit, Docker, Git
-- IDEs: Cursor, Claude Code, VSCode
+- Languages: Python, C++, JavaScript, SQL
+- ML/AI: PyTorch, Keras, ONNX Runtime, YOLOv8, OpenCV, LangChain, FAISS, ChromaDB, RAG, NLP, time series forecasting
+- Shipping: Flask, Docker, AWS (EC2, S3), Streamlit, React, Node.js, Vercel, Render, GitHub CI/CD
+- Databases: MySQL, DynamoDB
 
 EXPERIENCE:
-1. LLM Intern - Edunet Foundation (Jan 2025 - Feb 2025, Remote)
-   - Built NLP chatbot with 90%+ intent accuracy
-   - Reduced API latency by 25%
-
-2. Summer Project Intern - Experiential Learning Centre, TIET (Jun 2025 - Jul 2025)
-   - Built YOLOv8 computer vision system, 89.7% mAP
-   - Presented to 10+ faculty, received commendation
+1. Student developer, Probability for AI, a remote Stanford University course (Oct to Nov 2026). This was a course, not employment. Built 7 interactive apps: The AI doctor, Rewrite GPT-2, Planet hunters, The Hidden Chamber, Small Art Model, Inference Time Calculator, Word Detective.
+2. Summer project intern, Experiential Learning Centre, Thapar Institute (Jun to Jul 2025). Led an animal-hazard detector for roads with YOLOv8, OpenCV and SUMO, reviewed by 10+ faculty.
+3. LLM intern, Edunet Foundation (Jan to Feb 2025). Built MediQuery. Selected for an accelerator programme co-sponsored by Microsoft and SAP.
+4. Undergraduate research assistant, Thapar Institute (Aug 2024 to May 2025). 5G latency forecasting, co-authored a journal submission.
 
 PROJECTS:
-1. AI Road Intelligence - YOLOv8 + SUMO, 45 FPS, <50ms latency
-2. VisionCARE AI - Cataract Detection, Ensemble CNN, Streamlit
-3. Healthcare Assistant - LangChain RAG, FAISS, 2050+ medical topics, 40% relevance improvement
-4. Cloud File Management - AWS S3, Flask, IAM, EC2, multi-region replication
-5. Delay Pattern Prediction in 5G - RNN/LSTM, 95% accuracy, 40K+ traces from KTH dataset
+1. 5G latency predictor: hybrid LSTM on 40,000+ packet traces from the KTH Expeca testbed, 94.68% tracking accuracy, R2 0.91, memory cut from 450 MB to 80 MB with ONNX, 3,470 packets scored in 2.5 s. Live at forecasting-5g.vercel.app
+2. Support agent: classifies, retrieves, routes and drafts replies to customer tweets. 72.5% intent accuracy on 200 hand-reviewed examples, against 66% for keyword rules.
+3. MediQuery: RAG over a 759-page medical encyclopedia, 7,470 chunks, 40 ms vector search, answers in under 1.2 s.
+4. Road intelligence: YOLOv8 cattle detection driving a SUMO traffic simulation, 80% less compute through frame sampling.
+5. Rate limiter in C++: token bucket, fixed window and sliding window, written from scratch.
+6. Document engine: PDF understanding for the Adobe "Connecting the Dots" hackathon, offline and CPU only.
+7. VisionCARE: cataract screening with an ensemble of CNNs, a team project.
+8. Cloud file manager: Flask on EC2 with S3 versioning and replication.
 
 ACHIEVEMENTS:
-- Adobe Hackathon: Top 4029 out of 115,000 teams
-- Complete Data Science & ML - Udemy (Krish Naik)
-- Geometrical Shape Detection - Verified by Thapar-LMS
+- National semi-finalist, Flipkart GRiD 8.0 (top 2% of 165,000+)
+- Adobe hackathon: ranked 4,029 of 115,000 teams
+- 6 Microsoft Learn trophies and 24 badges, including Azure AI Fundamentals
+- 500+ data structures and algorithms problems solved
 
 AVAILABILITY:
-- Open to internships, research collaborations, full-time roles
-- Actively learning: Agentic AI, LangGraph, Transformers fine-tuning`;
+- Open to internships, full-time roles and research collaborations`;
 
     const response = await fetch("https://api.anthropic.com/v1/messages", {
       method:  "POST",
